@@ -1,0 +1,46 @@
+{
+  "_note": "Every threshold and word list lives here. SKILL.md contains no magic numbers.",
+  "steps": {
+    "min": 3,
+    "max": 15,
+    "_note": "Under three it is not a method, it is a tip. Over fifteen it is two briefs, and the checker says which step is the seam."
+  },
+  "prose": {
+    "max_paragraph_words": 45,
+    "_note": "The draft is meant to be rough. A long polished block is the draft pretending to be finished, and the writer has to unpick it before they can rewrite it."
+  },
+  "quotes": {
+    "verbatim_only": true,
+    "min_length": 12,
+    "_note": "Every quoted string must appear in the transcript exactly. min_length skips short quoted fragments like a single word in quotes, which are labels rather than claims."
+  },
+  "headings": {
+    "require_action_verb": true,
+    "banned_openers": ["in", "after", "on", "at", "the", "a", "an", "about", "with", "for", "from", "during", "before", "when", "why", "what", "how"],
+    "_note": "A step heading names an action. 'Send the email' is a step. 'Email marketing' is a topic, and a topic is not something a reader can do."
+  },
+  "figures": {
+    "verbatim_only": true,
+    "_note": "Every number in the brief must appear in the transcript exactly as written. 40k does not become $40,000. Two numbers are never combined into a third."
+  },
+  "banned_words": [
+    "unlock", "elevate", "game-changer", "seamless", "robust", "streamline",
+    "leverage", "utilize", "delve", "dive into", "unpack", "tapestry",
+    "testament to", "boasts", "actually", "leak", "leaks", "leaking"
+  ],
+  "banned_patterns": {
+    "em_dash": "[\\u2014\\u2013]",
+    "summary_step": "(?im)^\\s*(then\\s+)?(optimi[sz]e|improve|focus on|work on|think about) your\\b",
+    "hedging": "(?i)\\b(might want to consider|you could possibly|may want to start|try to maybe)\\b"
+  },
+  "action_line": {
+    "vague_openers": ["understand", "master", "learn", "grasp", "get clarity",
+                      "run the sequence", "apply the framework", "know how",
+                      "familiarise", "familiarize", "explore", "discover how"],
+    "_note": "The action names where the reader starts and where they end up. 'Run the sequence' describes the article, not the reader, and is circular."
+  },
+  "markers": {
+    "patterns": ["STEP MISSING", "NUMBER NEEDED", "NAME NEEDED", "QUOTE NEEDED"],
+    "_note": "Gaps are marked, never filled. Every marker used in the body is listed again at the end for the writer."
+  }
+}
